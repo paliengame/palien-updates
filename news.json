@@ -1,0 +1,62 @@
+{
+  "discord": "",
+  "news": [
+    {
+      "id": "0.3.0",
+      "version": "0.3.0",
+      "date": "2026-12-22",
+      "title": { "tr": "Yeni duruşlar, yeni hamleler", "en": "New stances, new moves" },
+      "intro": {
+        "tr": "Karakterin artık silahını sıkıca kavrıyor. Kılıç iki elle tutuluyor, tabancayla nişan alınıyor.",
+        "en": "Your character finally holds a weapon like they mean it: two hands on the sword, a proper aim with the pistol."
+      },
+      "items": {
+        "tr": [
+          "Kılıç ve tabanca için ayrı duruş, yürüme ve koşma animasyonları eklendi.",
+          "Kılıç kombosu 5 vuruşa çıktı. Son vuruş dönerek atılıyor ve çevrendeki herkese değiyor.",
+          "Silahsız dövüşe tekme eklendi.",
+          "Tabancayla ateş ederken yana ve geriye doğru yürüyebilirsin.",
+          "Yüksekten düşünce çömeliyor, koşarken düşersen yuvarlanıyorsun.",
+          "Üç yeni dans geldi. Dans ederken G'ye tekrar basarak sıradakine geç.",
+          "Oyun Steam'in dilinde açılıyor. Dili Ayarlar'dan değiştirebilirsin.",
+          "Ana menüye güncelleme panosu ve Discord butonu eklendi.",
+          "Mini haritanın butonları düzeltildi."
+        ],
+        "en": [
+          "Added separate standing, walking and running animations for swords and pistols.",
+          "The sword combo now has 5 hits. The last one is a spin that hits everyone around you.",
+          "Added a kick to unarmed combat.",
+          "You can now walk sideways and backwards while firing a pistol.",
+          "You crouch when you land from high up, and roll if you were running.",
+          "Added three new dances. Press G again while dancing to switch to the next one.",
+          "The game now starts in your Steam language. You can change it in Settings.",
+          "Added this update board and a Discord button to the main menu.",
+          "Fixed the minimap buttons."
+        ]
+      }
+    },
+    {
+      "id": "0.2.0",
+      "version": "0.2.0",
+      "title": { "tr": "Birlikte oynama zamanı", "en": "Better together" },
+      "intro": {
+        "tr": "Çok oyunculu mod, sosyal özellikler ve Steam desteği geldi.",
+        "en": "Multiplayer, social features and Steam support have arrived."
+      },
+      "items": {
+        "tr": [
+          "Sunucu listesi eklendi. Kendi sunucunu da kurabilirsin.",
+          "Arkadaşlık, grup, özel mesaj ve oyuncular arası ticaret eklendi.",
+          "Karakterini baştan aşağı kendin boyayabilirsin.",
+          "Steam Cloud kaydı, başarımlar ve sıralama tabloları eklendi."
+        ],
+        "en": [
+          "Added a server list. You can also host your own server.",
+          "Added friends, parties, private messages and player trading.",
+          "You can now paint your character from head to toe.",
+          "Added Steam Cloud saves, achievements and leaderboards."
+        ]
+      }
+    }
+  ]
+}
