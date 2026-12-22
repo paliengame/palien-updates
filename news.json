@@ -2,6 +2,40 @@
   "discord": "",
   "news": [
     {
+      "id": "0.5.0",
+      "version": "0.5.0",
+      "date": "2026-12-22",
+      "title": { "tr": "Düello, gerçek pazar ve 13 yeni dil", "en": "Duels, a real market and 13 new languages" },
+      "intro": {
+        "tr": "Bir oyuncuya bak, F'ye bas ve onu düelloya çağır.",
+        "en": "Look at another player, press F and challenge them to a duel."
+      },
+      "items": {
+        "tr": [
+          "Düello: iki taraf da kabul edince başlar, iki taraf da tam canla girer. Kaybeden hiçbir şey yitirmez.",
+          "Goblin'in pazarında artık sadece gerçek oyuncular var. Eşyan sen oyunda değilken de satılır, parası postana gelir.",
+          "Tek oyunculuda eski pazara koyduğun eşyalar postana döndü, Goblin'den geri al.",
+          "Goblin'in ekranı baştan yapıldı: seninle konuşur, pazarı, arenayı ve postanı bir bakışta gösterir.",
+          "Vuruşlar yenilendi: kılıç izi, daha iyi kan ve kıvılcım, yaratıklarda geri tepme.",
+          "Ayak sesleri adımlarla tam oturuyor. Yürürken toz kalkıyor, kumda ve karda iz kalıyor.",
+          "Diğer oyuncuların vuruşlarını, adımlarını ve inişlerini artık duyuyorsun.",
+          "Yeni diller: Çince, Hintçe, İspanyolca, Arapça, Fransızca, Bengalce, Portekizce, Rusça, Urduca, Endonezce, Almanca, Japonca ve Marathi. Ayarlar › Dil.",
+          "Kendi sunucunu kuruyorsan: sunucu kiti artık kendini güncelliyor."
+        ],
+        "en": [
+          "Duels: they start when both players accept, and both fight with full health. The loser loses nothing.",
+          "The Goblin's market now has real players only. Your items sell even while you are offline, and the money goes to your mail.",
+          "Items you had for sale in the old single-player market are back in your mail. Collect them from the Goblin.",
+          "The Goblin's screen is all new: he talks to you and shows the market, the arena and your mail at a glance.",
+          "Hits feel better: sword trails, new blood and sparks, and creatures that recoil.",
+          "Footsteps match your steps exactly. You kick up dust, and leave prints in sand and snow.",
+          "You can now hear other players' hits, footsteps and landings.",
+          "New languages: Chinese, Hindi, Spanish, Arabic, French, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese and Marathi. See Settings › Language.",
+          "Hosting a server? The server kit now updates itself."
+        ]
+      }
+    },
+    {
       "id": "0.4.2",
       "version": "0.4.2",
       "date": "2026-12-22",
