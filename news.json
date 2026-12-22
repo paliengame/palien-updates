@@ -2,6 +2,17 @@
   "discord": "",
   "news": [
     {
+      "id": "0.4.1",
+      "version": "0.4.1",
+      "date": "2026-12-22",
+      "title": { "tr": "Atölye düzeltmeleri", "en": "Workshop fixes" },
+      "intro": { "tr": "", "en": "" },
+      "items": {
+        "tr": ["Yüklediğin çizim artık listelerde hemen görünüyor.", "Keşfet listesi artık her açılışta güncel geliyor."],
+        "en": ["A design you upload now shows up in the lists right away.", "The Browse list is now up to date every time you open it."]
+      }
+    },
+    {
       "id": "0.4.0",
       "version": "0.4.0",
       "date": "2026-12-22",
