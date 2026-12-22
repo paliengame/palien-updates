@@ -2,6 +2,17 @@
   "discord": "",
   "news": [
     {
+      "id": "0.4.2",
+      "version": "0.4.2",
+      "date": "2026-12-22",
+      "title": { "tr": "Kendi sunucunu kurmak daha kolay", "en": "Hosting your own server is easier" },
+      "intro": { "tr": "", "en": "" },
+      "items": {
+        "tr": ["Yeni sunucu kiti evdeki modemde portu kendisi açıyor.", "Sunucunla aynı evdeysen listeden doğrudan girebiliyorsun.", "Yeni kitle açılan sunucuların adresi değişse de karakterin kaybolmuyor.", "Ana sunucunun adresi oyun açıkken de yenileniyor."],
+        "en": ["The new server kit opens the port on your home router by itself.", "If you are in the same home as your server, you can join it straight from the list.", "Your character is kept even if a server running the new kit changes its address.", "The address of the main server is now refreshed while the game is open."]
+      }
+    },
+    {
       "id": "0.4.1",
       "version": "0.4.1",
       "date": "2026-12-22",
