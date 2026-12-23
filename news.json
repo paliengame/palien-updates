@@ -2,6 +2,38 @@
   "discord": "",
   "news": [
     {
+      "id": "0.6.1",
+      "version": "0.6.1",
+      "date": "2026-12-23",
+      "title": { "tr": "Ortak ganimet ve yeni + parıltısı", "en": "Shared loot and a new + glow" },
+      "intro": {
+        "tr": "Arkadaşlarınla oynarken düşen eşyaları artık herkes görüyor.",
+        "en": "When you play with friends, everyone now sees the items that drop."
+      },
+      "items": {
+        "tr": [
+          "Düşen eşyaları herkes görür. İlk 15 saniye kesenin hakkı, sonra kim isterse alır. Göktaşı ödülünde bu süre 30 saniye.",
+          "Göktaşının sandığı ve kristalleri artık sadece en çok hasarı verene düşüyor. Vuran herkes yine XP alıyor.",
+          "+ basılan bütün ekipmanlar parlıyor: kılıç, silah, kask ve zırh. Parıltı baştan yapıldı, + arttıkça güçleniyor.",
+          "Arkadaşın iksir içince efektini sen de görüyorsun.",
+          "Kan artık kılıcın ucundan değil, vurduğun yerden çıkıyor.",
+          "Goblin'in pazarı ilan fiyatını piyasaya göre öneriyor: en ucuz ilanın 1 $ altı.",
+          "Karakter dururken titremiyor. Fareyi hızlı çevirince kamera daha akıcı.",
+          "Donma ve kapanmalara karşı önlemler eklendi."
+        ],
+        "en": [
+          "Everyone sees dropped items. For the first 15 seconds they belong to whoever made the kill, then anyone can take them. For meteor rewards it is 30 seconds.",
+          "A meteor's chest and crystals now go only to the player who dealt the most damage. Everyone who hit it still gets XP.",
+          "All upgraded gear glows now: swords, guns, helmets and armor. The glow is brand new and grows with each +.",
+          "You can see the effect when a friend drinks a potion.",
+          "Blood now comes from where you hit, not from the tip of the sword.",
+          "The Goblin's market suggests a price based on real offers: $1 below the cheapest one.",
+          "Your character no longer twitches while standing. The camera is smoother when you turn fast.",
+          "Added safeguards against freezes and crashes."
+        ]
+      }
+    },
+    {
       "id": "0.6.0",
       "version": "0.6.0",
       "date": "2026-12-23",
