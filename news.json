@@ -2,6 +2,35 @@
   "discord": "https://discord.gg/sa69jRSPN8",
   "news": [
     {
+      "id": "0.9.0",
+      "version": "0.9.0",
+      "date": "2026-12-24",
+      "title": {
+        "tr": "Yeni köy meydanı, yeni zırhlar",
+        "en": "New village square, new armor"
+      },
+      "intro": {
+        "tr": "Köy baştan süslendi; bütün zırh, pantolon ve ayakkabılar yeniden modellendi.",
+        "en": "The village got a full makeover, and every chest piece, pants and boots was remodeled."
+      },
+      "items": {
+        "tr": [
+          "Köy meydanına çeşme, taş döşeme, sokak lambaları ve çiçekler geldi; dört ev meydanın dört yanına yerleşti, hepsinin çitli bahçesi var.",
+          "Dragus geyik boynuzlu bir av evine, Demirci de dev fırınlı kendi demirhanesine taşındı.",
+          "Bütün zırh, pantolon ve ayakkabılar baştan modellendi: vücuda tam oturuyor ve her takım birbirinden farklı görünüyor.",
+          "3 yeni takım: Samuray (Lv.27), Ejder (Lv.38) ve Orman Ruhu (Lv.53).",
+          "Zırhların seviyeleri ve güçleri yeniden dengelendi; Samuray, Gölge ve Yıldız takımları kritik şansı da veriyor."
+        ],
+        "en": [
+          "The village square now has a fountain, stone paving, street lamps and flowers, with four houses around it, each with its own fenced garden.",
+          "Dragus moved into a hunting lodge topped with antlers, and the Blacksmith into a proper smithy with a giant furnace.",
+          "All chest pieces, pants and boots were remodeled from scratch: they fit your body properly and every set looks different.",
+          "3 new sets: Samurai (Lv.27), Dragon (Lv.38) and Forest Spirit (Lv.53).",
+          "Armor levels and stats were rebalanced; the Samurai, Shadow and Star sets also grant crit chance."
+        ]
+      }
+    },
+    {
       "id": "0.8.1",
       "version": "0.8.1",
       "date": "2026-12-23",
