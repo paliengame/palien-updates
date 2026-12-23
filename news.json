@@ -2,6 +2,43 @@
   "discord": "",
   "news": [
     {
+      "id": "0.6.0",
+      "version": "0.6.0",
+      "date": "2026-12-23",
+      "title": {
+        "tr": "Yeni dükkânlar ve daha adil bir ekonomi",
+        "en": "New shops and a fairer economy"
+      },
+      "intro": {
+        "tr": "Pazar, arena, Tüccar ve Demirci baştan yapıldı.",
+        "en": "The market, the arena, the Merchant and the Blacksmith are all new."
+      },
+      "items": {
+        "tr": [
+          "Goblin, Tüccar ve Demirci artık karşında duruyor ve seninle konuşuyor. Üstlerine tıklamayı dene.",
+          "Pazar gerçek bir tezgâh gibi: eşyalar raflarda, ucuz ve pahalı ilanlar işaretli.",
+          "Arenaya girmeden önce kendini ve karşına çıkabilecek patronları görüyorsun; güçleri ve ödülleri yanlarında yazıyor.",
+          "Demircide +9'a giden yolun tamamı, her adımın şansı ve eksik malzemen tek bakışta.",
+          "Gold paketleri büyüdü: 1 $ artık 100 değil 250 Gold.",
+          "Yaratıklar kendi seviyelerine yakın eşya düşürüyor. Patronlardan daha çok kristal, özel eşya ve ekipman çıkıyor.",
+          "Lv.50 üstü eşyalar artık son haritadaki Buz Golemi'nden, göktaşı sandıklarından ve arenadan geliyor. Son harita her seviyede kazandırıyor.",
+          "Arena ödülü seninle büyüyor ve içinden kendi seviyende bir sandık çıkıyor. Güçlenince patron da güçleniyor.",
+          "Demircide yüksek seviyeli yükseltmeler ucuzladı. Buna karşılık sandıklardan +3 ve +4 eşya biraz daha az çıkıyor."
+        ],
+        "en": [
+          "The Goblin, the Merchant and the Blacksmith now stand in front of you and talk. Try clicking on them.",
+          "The market looks like a real stall: items sit on shelves, and cheap and pricey offers are marked.",
+          "Before you enter the arena you see yourself and the bosses you may face, with their strength and the rewards.",
+          "The Blacksmith shows the whole path to +9, the chance of each step and what you are missing.",
+          "Gold packs are bigger: $1 now gives 250 Gold instead of 100.",
+          "Creatures drop items close to their own level. Bosses give more crystals, special items and gear.",
+          "Items above level 50 now come from the Frost Golem on the last map, from meteor chests and from the arena. The last map pays off at every level.",
+          "Arena rewards grow with you and include a chest of your own level. As you get stronger, so does the boss.",
+          "High upgrades at the Blacksmith are cheaper. In return, chests give +3 and +4 items a little less often."
+        ]
+      }
+    },
+    {
       "id": "0.5.0",
       "version": "0.5.0",
       "date": "2026-12-22",
