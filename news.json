@@ -2,6 +2,39 @@
   "discord": "",
   "news": [
     {
+      "id": "0.6.2",
+      "version": "0.6.2",
+      "date": "2026-12-23",
+      "title": {
+        "tr": "Yeni ayarlar ve Dragus",
+        "en": "New settings and a new Dragus"
+      },
+      "intro": {
+        "tr": "Ayarlar menüsü ve Dragus baştan yapıldı, parıltı hataları düzeldi.",
+        "en": "The settings menu and Dragus are brand new, and the glow bugs are fixed."
+      },
+      "items": {
+        "tr": [
+          "Ayarlar baştan yapıldı: görüntü kalitesi, FPS sınırı, tam ekran, ayrı ses ayarları, kan ve kamera sarsıntısı seçenekleri.",
+          "Dragus'un görev ekranı yenilendi: hedefler, ilerleme ve ödüller tek bakışta.",
+          "Parıltı artık +5'te başlıyor ve her + ile güçleniyor. Kılıcın arkasındaki siyah kutu düzeldi.",
+          "Seninle arasında 15 ya da daha fazla seviye olan yaratıklar sadece XP veriyor, para ve eşya düşürmüyor. Buzul Yer yüksek seviyelerde de kazandırır.",
+          "Gold Market fiyatları ve süreleri yeniden ayarlandı. VIP Hız İksiri, Mıknatıs ve Mermi artık 24 saat sürüyor.",
+          "Sıralamada seviyeler yeniden görünüyor.",
+          "Yetenek puanı verirken kutu artık oynamıyor. Mini haritanın yanındaki düğmeler kalktı, kısayol tuşları aynı."
+        ],
+        "en": [
+          "Settings are brand new: graphics quality, FPS limit, fullscreen, separate sound sliders, blood and camera shake options.",
+          "Dragus has a new quest screen: goals, progress and rewards at a glance.",
+          "The glow now starts at +5 and grows with each +. The black box behind the sword is fixed.",
+          "Creatures 15 or more levels away from you only give XP, no money or items. The Glacier still pays off at high levels.",
+          "Gold Market prices and durations were rebalanced. The VIP Speed Potion, Magnet and Ammo now last 24 hours.",
+          "Levels are back in the rankings.",
+          "The talents box no longer jumps when you spend points. The buttons next to the minimap are gone, the shortcut keys still work."
+        ]
+      }
+    },
+    {
       "id": "0.6.1",
       "version": "0.6.1",
       "date": "2026-12-23",
