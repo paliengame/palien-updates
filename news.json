@@ -2,6 +2,33 @@
   "discord": "",
   "news": [
     {
+      "id": "0.7.1",
+      "version": "0.7.1",
+      "date": "2026-12-23",
+      "title": {
+        "tr": "Gold eşyaları artık envanterde",
+        "en": "Gold items in your inventory"
+      },
+      "intro": {
+        "tr": "Gold Market'ten aldığın eşyayı bulmak ve kullanmak artık çok kolay.",
+        "en": "Finding and using what you buy in the Gold Market is now much easier."
+      },
+      "items": {
+        "tr": [
+          "Satın alınca açılan kart, eşyanın ne yaptığını anlatır ve hemen kullanmanı sağlar.",
+          "Kullanmadığın Gold eşyaları envanterdeki yeni \"Gold eşyaların\" bölümünde durur: tıkla ve kullan.",
+          "Satın aldıkların artık beklemeden görünür.",
+          "Otomatik Av açılınca nasıl başlatacağın yazar. H tuşu ekranda gösterilir."
+        ],
+        "en": [
+          "A card now appears after each purchase: it explains the item and lets you use it right away.",
+          "Unused Gold items wait in the new \"Your Gold items\" section of the inventory: click to use.",
+          "Purchases now show up without the wait.",
+          "When Auto Hunt is activated, the game tells you how to start it. The H key is shown on screen."
+        ]
+      }
+    },
+    {
       "id": "0.7.0",
       "version": "0.7.0",
       "date": "2026-12-23",
