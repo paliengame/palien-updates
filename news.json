@@ -2,6 +2,33 @@
   "discord": "https://discord.gg/sa69jRSPN8",
   "news": [
     {
+      "id": "0.8.1",
+      "version": "0.8.1",
+      "date": "2026-12-23",
+      "title": {
+        "tr": "Daha akıcı oyun",
+        "en": "Smoother gameplay"
+      },
+      "intro": {
+        "tr": "Oyun artık belirgin şekilde daha yüksek FPS ile çalışıyor; görüntü kalitesi aynı.",
+        "en": "The game now runs at noticeably higher FPS with the same visual quality."
+      },
+      "items": {
+        "tr": [
+          "Köy, orman ve kalabalık yerler çok daha akıcı: çizim yükü yarıya indi.",
+          "Kask takınca kafan artık küçülmüyor; 16 kaskın hepsi kafaya yeniden oturtuldu.",
+          "Pazarda, dükkânlarda, takasta ve ödüllerde eşyanın üstüne gelince ayrıntı kartı açılır: gereken seviye, hasar ve üstündekiyle farkı.",
+          "Karakterini yeniden boyayınca sol üstteki profil resmin hemen güncellenir."
+        ],
+        "en": [
+          "The village, forests and crowded areas run much smoother: the drawing load was cut in half.",
+          "Your head no longer shrinks when you wear a helmet, and all 16 helmets were refitted.",
+          "Hover over an item in the market, shops, trades or rewards to see a detail card: required level, damage and how it compares to your gear.",
+          "Repainting your character now updates your profile picture right away."
+        ]
+      }
+    },
+    {
       "id": "0.8.0",
       "version": "0.8.0",
       "date": "2026-12-23",
@@ -127,7 +154,10 @@
       "id": "0.6.1",
       "version": "0.6.1",
       "date": "2026-12-23",
-      "title": { "tr": "Ortak ganimet ve yeni + parıltısı", "en": "Shared loot and a new + glow" },
+      "title": {
+        "tr": "Ortak ganimet ve yeni + parıltısı",
+        "en": "Shared loot and a new + glow"
+      },
       "intro": {
         "tr": "Arkadaşlarınla oynarken düşen eşyaları artık herkes görüyor.",
         "en": "When you play with friends, everyone now sees the items that drop."
@@ -196,7 +226,10 @@
       "id": "0.5.0",
       "version": "0.5.0",
       "date": "2026-12-22",
-      "title": { "tr": "Düello, gerçek pazar ve 13 yeni dil", "en": "Duels, a real market and 13 new languages" },
+      "title": {
+        "tr": "Düello, gerçek pazar ve 13 yeni dil",
+        "en": "Duels, a real market and 13 new languages"
+      },
       "intro": {
         "tr": "Bir oyuncuya bak, F'ye bas ve onu düelloya çağır.",
         "en": "Look at another player, press F and challenge them to a duel."
@@ -230,29 +263,60 @@
       "id": "0.4.2",
       "version": "0.4.2",
       "date": "2026-12-22",
-      "title": { "tr": "Kendi sunucunu kurmak daha kolay", "en": "Hosting your own server is easier" },
-      "intro": { "tr": "", "en": "" },
+      "title": {
+        "tr": "Kendi sunucunu kurmak daha kolay",
+        "en": "Hosting your own server is easier"
+      },
+      "intro": {
+        "tr": "",
+        "en": ""
+      },
       "items": {
-        "tr": ["Yeni sunucu kiti evdeki modemde portu kendisi açıyor.", "Sunucunla aynı evdeysen listeden doğrudan girebiliyorsun.", "Yeni kitle açılan sunucuların adresi değişse de karakterin kaybolmuyor.", "Ana sunucunun adresi oyun açıkken de yenileniyor."],
-        "en": ["The new server kit opens the port on your home router by itself.", "If you are in the same home as your server, you can join it straight from the list.", "Your character is kept even if a server running the new kit changes its address.", "The address of the main server is now refreshed while the game is open."]
+        "tr": [
+          "Yeni sunucu kiti evdeki modemde portu kendisi açıyor.",
+          "Sunucunla aynı evdeysen listeden doğrudan girebiliyorsun.",
+          "Yeni kitle açılan sunucuların adresi değişse de karakterin kaybolmuyor.",
+          "Ana sunucunun adresi oyun açıkken de yenileniyor."
+        ],
+        "en": [
+          "The new server kit opens the port on your home router by itself.",
+          "If you are in the same home as your server, you can join it straight from the list.",
+          "Your character is kept even if a server running the new kit changes its address.",
+          "The address of the main server is now refreshed while the game is open."
+        ]
       }
     },
     {
       "id": "0.4.1",
       "version": "0.4.1",
       "date": "2026-12-22",
-      "title": { "tr": "Atölye düzeltmeleri", "en": "Workshop fixes" },
-      "intro": { "tr": "", "en": "" },
+      "title": {
+        "tr": "Atölye düzeltmeleri",
+        "en": "Workshop fixes"
+      },
+      "intro": {
+        "tr": "",
+        "en": ""
+      },
       "items": {
-        "tr": ["Yüklediğin çizim artık listelerde hemen görünüyor.", "Keşfet listesi artık her açılışta güncel geliyor."],
-        "en": ["A design you upload now shows up in the lists right away.", "The Browse list is now up to date every time you open it."]
+        "tr": [
+          "Yüklediğin çizim artık listelerde hemen görünüyor.",
+          "Keşfet listesi artık her açılışta güncel geliyor."
+        ],
+        "en": [
+          "A design you upload now shows up in the lists right away.",
+          "The Browse list is now up to date every time you open it."
+        ]
       }
     },
     {
       "id": "0.4.0",
       "version": "0.4.0",
       "date": "2026-12-22",
-      "title": { "tr": "Steam Atölyesi geldi", "en": "Steam Workshop is here" },
+      "title": {
+        "tr": "Steam Atölyesi geldi",
+        "en": "Steam Workshop is here"
+      },
       "intro": {
         "tr": "Boyadığın karakteri herkesle paylaş, başkalarının çizdiklerini tek tıkla giy.",
         "en": "Share the character you painted, and wear designs made by other players with one click."
@@ -278,7 +342,10 @@
       "id": "0.3.0",
       "version": "0.3.0",
       "date": "2026-12-22",
-      "title": { "tr": "Yeni duruşlar, yeni hamleler", "en": "New stances, new moves" },
+      "title": {
+        "tr": "Yeni duruşlar, yeni hamleler",
+        "en": "New stances, new moves"
+      },
       "intro": {
         "tr": "Karakterin artık silahını sıkıca kavrıyor. Kılıç iki elle tutuluyor, tabancayla nişan alınıyor.",
         "en": "Your character finally holds a weapon like they mean it: two hands on the sword, a proper aim with the pistol."
@@ -311,7 +378,10 @@
     {
       "id": "0.2.0",
       "version": "0.2.0",
-      "title": { "tr": "Birlikte oynama zamanı", "en": "Better together" },
+      "title": {
+        "tr": "Birlikte oynama zamanı",
+        "en": "Better together"
+      },
       "intro": {
         "tr": "Çok oyunculu mod, sosyal özellikler ve Steam desteği geldi.",
         "en": "Multiplayer, social features and Steam support have arrived."
