@@ -2,6 +2,35 @@
   "discord": "",
   "news": [
     {
+      "id": "0.8.0",
+      "version": "0.8.0",
+      "date": "2026-12-23",
+      "title": {
+        "tr": "Yepyeni ganimetler",
+        "en": "All-new trophies"
+      },
+      "intro": {
+        "tr": "Artık her yaratığın kendine özgü bir ganimeti var; hepsi yeniden modellendi.",
+        "en": "Every creature now has its own trophy, and all of them have been remodeled."
+      },
+      "items": {
+        "tr": [
+          "9 yeni ganimet: Zehir Kesesi, Akrep İğnesi, Yarasa Kanadı, Ejder Pulu, Lagadon Dikeni, Kaya Kabuğu, Yeti Pençesi, Triposor Gözü ve Buz Kalbi.",
+          "Eski 26 ganimet de baştan modellendi: artık daha canlı ve ayrıntılılar.",
+          "Demircide malzemeler yenilendi: silahlar diş ve pençe, zırhlar kabuk ve post ister. +5'ten sonra yanına bir bağlayıcı eklenir.",
+          "Ganimetin üstüne gelince neye yaradığı ve kimden düştüğü yazar.",
+          "Çantanın her sayfası 35 yuva oldu; Tüccar, Goblin ve Demirci pencereleri derlenip toparlandı."
+        ],
+        "en": [
+          "9 new trophies: Toxin Sac, Scorpion Stinger, Bat Wing, Dragon Scale, Lagadon Spike, Rock Shell, Yeti Paw, Triposaur Eye and Frost Heart.",
+          "The 26 older trophies were remodeled too, with richer color and detail.",
+          "New blacksmith materials: weapons need fangs and claws, armor needs shells and hides. Beyond +5, a binder is needed as well.",
+          "Hover over a trophy to see what it's for and which creature drops it.",
+          "Each bag page now has 35 slots, and the Merchant, Goblin and Blacksmith windows are tidier."
+        ]
+      }
+    },
+    {
       "id": "0.7.1",
       "version": "0.7.1",
       "date": "2026-12-23",
