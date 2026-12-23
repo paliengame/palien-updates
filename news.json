@@ -2,6 +2,39 @@
   "discord": "",
   "news": [
     {
+      "id": "0.7.0",
+      "version": "0.7.0",
+      "date": "2026-12-23",
+      "title": {
+        "tr": "Evcil hayvanlar geldi",
+        "en": "Pets are here"
+      },
+      "intro": {
+        "tr": "Yanında gezen, bazıları seninle dövüşen dört evcil hayvan ve yenilenen ana menü.",
+        "en": "Four pets that walk beside you, two of them fight with you, plus a refreshed main menu."
+      },
+      "items": {
+        "tr": [
+          "Güvercin ve tavşan yanında gezer, bütün özelliklerini %5 artırır.",
+          "Kedi ve kurt senin vurduğun yaratığa saldırır, bütün özelliklerini %10 artırır.",
+          "Gold Market'te 1, 8 ve 24 saatlik seçenekler var. Süre sadece oyundayken işler; aynı türden yenisi süreyi uzatır.",
+          "Göktaşı sandığından düşük bir şansla 1 saatlik evcil hayvan çıkabilir.",
+          "Ana menüde artık Europe sunucusundaki karakterin görünüyor: adı, seviyesi, eşyaları ve evcil hayvanı.",
+          "Ayarlara V-Sync seçeneği geldi: kapatınca FPS ekranının hızını aşabilir.",
+          "NPC ekranlarındaki canlı modeller artık akıcı. Dil seçiminde bayraklar var. Melek Kanatları uzaktan da net görünüyor."
+        ],
+        "en": [
+          "The pigeon and the rabbit walk beside you and raise all your stats by 5%.",
+          "The cat and the wolf attack the creature you hit and raise all your stats by 10%.",
+          "The Gold Market has 1, 8 and 24 hour options. Time only runs while you play; another of the same kind extends it.",
+          "Meteor chests have a small chance to hold a 1 hour pet.",
+          "The main menu now shows your character from the Europe server: name, level, gear and pet.",
+          "New V-Sync option in the settings: when off, FPS can go beyond your screen's refresh rate.",
+          "The live models on NPC screens are now smooth. The language list has flags. Angel Wings are clear from a distance too."
+        ]
+      }
+    },
+    {
       "id": "0.6.2",
       "version": "0.6.2",
       "date": "2026-12-23",
