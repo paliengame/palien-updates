@@ -2,6 +2,35 @@
   "discord": "https://discord.gg/sa69jRSPN8",
   "news": [
     {
+      "id": "0.10.2",
+      "version": "0.10.2",
+      "date": "2026-12-24",
+      "title": {
+        "tr": "Kanatlar artık gerçekten uçuruyor",
+        "en": "Wings that really fly"
+      },
+      "intro": {
+        "tr": "Kanatlar, köy ve güvercin elden geçti.",
+        "en": "We reworked the wings, the village and the pigeon."
+      },
+      "items": {
+        "tr": [
+          "Melek Kanatları yenilendi: Space'e art arda 3 kez bas, her basışta kanat çırpıp yüksel, sonra süzülerek in.",
+          "Kanat takılıyken karakter artık yatmıyor: yerde dik koşuyor, havada kanatları gerçekten çırpıyor.",
+          "Güvercin evcil hayvanı yeni modeliyle geldi: yerde gagalıyor, sen koşunca kanatlanıp yanında uçuyor.",
+          "Köydeki beyaz çitler kahverengi ahşap oldu.",
+          "Meydanın ve yolların taşları yenilendi: daha doğal renk, pütür ve yosun."
+        ],
+        "en": [
+          "Angel Wings reworked: press Space up to 3 times in a row, beat your wings higher each time, then glide down.",
+          "Your character no longer lies flat while wearing wings: run upright on the ground and see the wings really beat in the air.",
+          "The pigeon pet has a new model: it pecks on the ground and takes off to fly beside you when you run.",
+          "The white village fences are now brown wood.",
+          "New stone for the village square and paths: more natural colour, texture and moss."
+        ]
+      }
+    },
+    {
       "id": "0.10.1",
       "version": "0.10.1",
       "date": "2026-12-24",
