@@ -2,6 +2,39 @@
   "discord": "https://discord.gg/sa69jRSPN8",
   "news": [
     {
+      "id": "0.10.0",
+      "version": "0.10.0",
+      "date": "2026-12-24",
+      "title": {
+        "tr": "Işınlayıcı Azgar ve atılma saldırısı",
+        "en": "Azgar the Teleporter and a new dash attack"
+      },
+      "intro": {
+        "tr": "UFO'ların önünde yeni bir dost bekliyor. Kılıcınla ileri atılabiliyor, ağaçların arkasında kendini görebiliyorsun.",
+        "en": "A new friend is waiting by the UFOs. You can now dash forward with your sword and see yourself behind trees."
+      },
+      "items": {
+        "tr": [
+          "Her UFO'nun önünde Azgar duruyor: ücretini öde, istediğin dünyaya anında ışınlan. UFO ile gitmek hâlâ bedava.",
+          "Azgar'dan 16 yeni hikâyeli görev: istediği eşyaları bul, getir, ödülünü al.",
+          "Space + sol tık: kılıcınla ileri atılıp yaratıkların içinden geçersin.",
+          "Karakterinin önüne gelen ağaçlar ve binalar saydamlaşıyor.",
+          "Darbe aldığında vurulduğun yerden kan çıkıyor; ne kadar çıkacağı vuranın gücüne bağlı (Ayarlar'dan kapatılabilir).",
+          "Dragus'tan Buzul Yer için 5 yeni görev; \"Buzul Yer'e git\" görevinde artık savaş da var.",
+          "İki görevi aynı anda sürdürebilirsin: J tuşu haritada gösterilen görevi değiştirir."
+        ],
+        "en": [
+          "Azgar stands in front of every UFO: pay the fee and teleport to any world instantly. Taking the UFO is still free.",
+          "16 new story quests from Azgar: find the items he asks for, bring them over and claim your reward.",
+          "Space + left click: dash forward with your sword, straight through your enemies.",
+          "Trees and buildings that block the view of your character now turn see-through.",
+          "When you get hit, you bleed from the wound; how much depends on how strong the attacker is (can be turned off in Settings).",
+          "5 new Frostlands quests from Dragus, and the \"go to the Frostlands\" quest now includes a fight.",
+          "You can run two quests at once: press J to switch which one is shown on the map."
+        ]
+      }
+    },
+    {
       "id": "0.9.0",
       "version": "0.9.0",
       "date": "2026-12-24",
