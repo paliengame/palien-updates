@@ -2,6 +2,39 @@
   "discord": "https://discord.gg/sa69jRSPN8",
   "news": [
     {
+      "id": "0.10.1",
+      "version": "0.10.1",
+      "date": "2026-12-24",
+      "title": {
+        "tr": "Azgar ile tanışma ve sohbet düzeni",
+        "en": "Meet Azgar and a tidier chat"
+      },
+      "intro": {
+        "tr": "Geri bildirimlerinizle küçük ama güzel düzeltmeler yaptık.",
+        "en": "Small but welcome fixes, based on your feedback."
+      },
+      "items": {
+        "tr": [
+          "Dragus'tan yeni görev: UFO'nun yanındaki Azgar ile tanış ve ondan ilk görevini al.",
+          "Azgar'ın istediği eşyalar artık biraz daha zor düşüyor.",
+          "Adım sesleri yenilendi: daha kısa, daha hafif, yankısız.",
+          "Üst üste yazılan mesajların baloncukları artık birbirine binmiyor.",
+          "Sohbete spam koruması geldi: çok hızlı yazan kısa süre bekler.",
+          "Steam Atölyesi'nde günde 1 çizim paylaşılabilir.",
+          "Sağ üstteki görev paneli ve para göstergesi sadeleşti."
+        ],
+        "en": [
+          "New quest from Dragus: meet Azgar next to the UFO and take his first quest.",
+          "The items Azgar asks for now drop a little less often.",
+          "Reworked footstep sounds: shorter, softer and without the echo.",
+          "Speech bubbles no longer overlap when you send several messages in a row.",
+          "Chat spam protection: typing too fast mutes you for a short while.",
+          "You can share 1 design per day on the Steam Workshop.",
+          "Cleaner quest panel and money display."
+        ]
+      }
+    },
+    {
       "id": "0.10.0",
       "version": "0.10.0",
       "date": "2026-12-24",
