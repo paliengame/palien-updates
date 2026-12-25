@@ -2,6 +2,35 @@
   "discord": "https://discord.gg/sa69jRSPN8",
   "news": [
     {
+      "id": "0.11.0",
+      "version": "0.11.0",
+      "date": "2026-12-25",
+      "title": {
+        "tr": "Yaratıklar artık daha tehlikeli",
+        "en": "Creatures just got more dangerous"
+      },
+      "intro": {
+        "tr": "Yaratıkların vuruşları artık seni zehirleyebilir, kanatabilir ya da sersemletebilir.",
+        "en": "Creature hits can now poison you, make you bleed or stun you."
+      },
+      "items": {
+        "tr": [
+          "Zehir: akrepler, örümcekler, kurbağalar ve Hydra vurunca zehirlenebilirsin. Karakterin yeşillenir ve birkaç saniye can kaybeder.",
+          "Kanama: kurt, ayı, timsah, vampir ve benzeri yırtıcılar yara açabilir. Yürüdüğün yere kan damlar.",
+          "Sersemleme: golemler, Yeti, koç ve benzeri ağır vuranlar seni 1-3 saniye hareketsiz bırakabilir. Bu sırada iksir içebilirsin.",
+          "Etkiler kısa sürer ve ekranın solunda kalan süresiyle görünür. Düelloda olmaz.",
+          "Çok oyunculuda arkadaşlarının zehirlendiğini, kanadığını ya da sersemlediğini sen de görürsün."
+        ],
+        "en": [
+          "Poison: scorpions, spiders, toads and the Hydra can poison you. Your character turns green and loses health for a few seconds.",
+          "Bleeding: wolves, bears, crocodiles, vampires and similar predators can open a wound. You leave a blood trail as you walk.",
+          "Stun: golems, the Yeti, rams and other heavy hitters can leave you unable to move for 1-3 seconds. You can still drink potions.",
+          "Effects are short and shown on the left with the time remaining. They do not happen in duels.",
+          "In multiplayer you can see when your friends are poisoned, bleeding or stunned."
+        ]
+      }
+    },
+    {
       "id": "0.10.3",
       "version": "0.10.3",
       "date": "2026-12-25",
