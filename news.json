@@ -2,6 +2,41 @@
   "discord": "https://discord.gg/sa69jRSPN8",
   "news": [
     {
+      "id": "0.10.3",
+      "version": "0.10.3",
+      "date": "2026-12-25",
+      "title": {
+        "tr": "Kanatlar düzeldi, bir sürü hata giderildi",
+        "en": "Wings fixed, plus a big bug sweep"
+      },
+      "intro": {
+        "tr": "Kanat hatasını giderdik ve bütün oyunu hatalara karşı elden geçirdik.",
+        "en": "We fixed the wing bug and went through the whole game looking for problems."
+      },
+      "items": {
+        "tr": [
+          "Kanadın bir kısmının bazı yerlerde görünmemesi düzeltildi.",
+          "Kanatla uçmak artık Space'e 2 kez basarak: bir zıplayış, bir kanat çırpışı.",
+          "Tüccar, demirci ve pazar penceresi açıkken 1-8 tuşları artık eşya değiştirmiyor; yanlış eşyanın satılmasının önüne geçildi.",
+          "Pazarda fiyatı 1.250 gibi noktalı yazınca ilanın 1 $'a çıkması düzeltildi.",
+          "Çok oyunculuda dünyayı yöneten oyuncu ölünce ya da takılınca yaratıkların donması ve seni görmemesi düzeltildi.",
+          "Bağlantı kopunca karakterinin başka sunucuya karışması düzeltildi; sunucular daha dayanıklı.",
+          "Işınlanırken artık hasar almıyorsun. Azgar'ın ücreti varınca alınıyor.",
+          "Esc tuşu ayarlarda ve takasta her zaman çalışıyor."
+        ],
+        "en": [
+          "Fixed part of the wings disappearing in some places.",
+          "Flying now takes 2 presses of Space: one jump, one wing beat.",
+          "Keys 1-8 no longer swap items while the merchant, blacksmith or market window is open, so you cannot sell the wrong item.",
+          "Fixed market listings going up for $1 when the price was typed with a separator, like 1.250.",
+          "Multiplayer: creatures no longer freeze or ignore you after the player running the world dies or lags.",
+          "Fixed your character carrying over to another server after a lost connection; servers are also sturdier.",
+          "You no longer take damage while teleporting, and Azgar only charges you on arrival.",
+          "Esc now always works in settings and in the trade window."
+        ]
+      }
+    },
+    {
       "id": "0.10.2",
       "version": "0.10.2",
       "date": "2026-12-24",
