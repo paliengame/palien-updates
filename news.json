@@ -2,6 +2,31 @@
   "discord": "https://discord.gg/sa69jRSPN8",
   "news": [
     {
+      "id": "0.12.2",
+      "version": "0.12.2",
+      "date": "2026-12-26",
+      "title": {
+        "tr": "Daha canlı renkler",
+        "en": "Brighter colors"
+      },
+      "intro": {
+        "tr": "Buzul Yer, Cehennem ve Arena'da soluk görünen karakterlerin ışığını düzelttik.",
+        "en": "We fixed the lighting that made characters look washed out in the Frostlands, Hell and the Arena."
+      },
+      "items": {
+        "tr": [
+          "Buzul Yer: güneş daha güçlü ve sıcak, kar daha aydınlık; karakterler ve yaratıklar kendi renginde.",
+          "Cehennem: karakterlerin gölgede kalan yüzü artık daha aydınlık.",
+          "Krallık Avlusu arenasının kendi ışığı var; oyuncunun ve patronun gölgesi yere düşüyor."
+        ],
+        "en": [
+          "Frostlands: the sun is stronger and warmer and the snow is brighter, so characters and creatures show their true colors.",
+          "Hell: the shaded side of characters is no longer so dark.",
+          "The Kingdom Court arena has its own lighting, and you and the boss now cast shadows on the floor."
+        ]
+      }
+    },
+    {
       "id": "0.12.1",
       "version": "0.12.1",
       "date": "2026-12-26",
