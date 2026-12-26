@@ -2,6 +2,33 @@
   "discord": "https://discord.gg/sa69jRSPN8",
   "news": [
     {
+      "id": "0.12.0",
+      "version": "0.12.0",
+      "date": "2026-12-26",
+      "title": {
+        "tr": "Gökyüzünün yarıldığı gece",
+        "en": "The night the sky broke"
+      },
+      "intro": {
+        "tr": "Tek kişilik oyun artık Palien'in hikâyesini anlatan kısa bir filmle başlıyor.",
+        "en": "Single-player now opens with a short film that tells the story of Palien."
+      },
+      "items": {
+        "tr": [
+          "Gökten düşen kara taş, içinden fışkıran yaratıklar, çakılan Palien gemisi ve Dragus'un anlaşması: yaklaşık bir buçuk dakika.",
+          "Tek kişiliğe ilk girişinde bir kez oynar. Zaten oynuyorsan da bir kez görürsün, kaydın olduğu gibi kalır.",
+          "İzlemek istemezsen Enter'a bas, oyun hemen başlasın.",
+          "Hikâyedeki gezgin senin boyadığın karakterdir. Henüz boyamadıysan klasik Palien görünür."
+        ],
+        "en": [
+          "A black stone falls from the sky, creatures pour out of it, a Palien ship crashes and Dragus offers a deal: about a minute and a half.",
+          "It plays once, the first time you enter single-player. If you already have a character you will see it once too, and your save stays as it is.",
+          "Not in the mood? Press Enter and the game starts right away.",
+          "The traveler in the story is the character you painted. If you have not painted one yet, you will see the classic Palien."
+        ]
+      }
+    },
+    {
       "id": "0.11.0",
       "version": "0.11.0",
       "date": "2026-12-25",
