@@ -2,6 +2,31 @@
   "discord": "https://discord.gg/sa69jRSPN8",
   "news": [
     {
+      "id": "0.13.0",
+      "version": "0.13.0",
+      "date": "2026-12-26",
+      "title": {
+        "tr": "Büyülü Taş ve daha yüksek demirci şansı",
+        "en": "Magic Stone and better Blacksmith odds"
+      },
+      "intro": {
+        "tr": "Demircide eşya yükseltmek artık daha kolay. Yeni Büyülü Taş ile başarısız olsan bile eşyan kırılmaz.",
+        "en": "Upgrading at the Blacksmith is now easier. With the new Magic Stone, your item does not shatter even if the upgrade fails."
+      },
+      "items": {
+        "tr": [
+          "Demircideki bütün başarı şansları 5 puan arttı: +1 için %95, +2 için %90 … +9 için %25.",
+          "Yeni eşya: Büyülü Taş. Demircide “Büyülü Taş kullan” anahtarını açarsan, başarısız olunca eşyan aynı artıda kalır; sadece para ve kristal gider, malzemelerin sende kalır. Her denemede 1 taş harcanır.",
+          "Büyülü Taş bütün yaratıklardan %1 ihtimalle düşer (senden 15 ve daha fazla seviye uzaktakiler yine ganimet vermez). Dükkânda satılmaz, ama pazarda oyunculardan alıp satabilirsin."
+        ],
+        "en": [
+          "Every Blacksmith success chance is 5 points higher: 95% for +1, 90% for +2 … 25% for +9.",
+          "New item: Magic Stone. Turn on “Use a Magic Stone” at the Blacksmith and a failed upgrade leaves your item at the same plus level; you only lose the money and crystals and keep your materials. Each attempt uses 1 stone.",
+          "Every creature has a 1% chance to drop a Magic Stone (creatures 15 or more levels away from you still drop nothing). Shops do not sell it, but you can trade it with other players on the market."
+        ]
+      }
+    },
+    {
       "id": "0.12.2",
       "version": "0.12.2",
       "date": "2026-12-26",
